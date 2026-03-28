@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Utilisateur</title>
+    <style>
+        body { font-family: sans-serif; margin: 50px; text-align: center; }
+        img { border-radius: 50%; border: 2px solid #ddd; }
+        .info { margin-top: 20px; font-size: 1.2em; }
+    </style>
+</head>
+<body>
+<h2>Profil Utilisateur</h2>
+
+<img th:src="${picture}" width="100" alt="Photo de profil"/>
+
+<div class="info">
+    <p>Nom : <strong th:text="${name}">Nom inconnu</strong></p>
+    <p>Email : <strong th:text="${email}">Email inconnu</strong></p>
+</div>
+
+<br>
+<a href="/logout" style="color: red;">Se déconnecter</a>
+</body>
+</html>
